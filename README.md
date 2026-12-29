@@ -1,6 +1,6 @@
 # AI Business Book 2027
 
-Landing website for the free book **How to Build and Grow a Business Using the Full Potential of AI in 2027** by Kieren Day, Founder of Cordoval.
+Landing website for the free book **How to Build and Grow a Business Using the Full Potential of AI in 2027** by Kieren Day. Cordoval is an independent software brand in the UK.
 
 ## Development
 
